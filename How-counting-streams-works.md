@@ -7,3 +7,6 @@ This is done to prevent users from abusing the system and "botting" the amount o
 
 ## What is the purpose of such a complex system?
 It is by far not an optimal solution, but it adds a layer of security by preventing users from botting the amount of streams of a song
+
+## Will the records on a stream persist forever?
+No, because these records are only used for statistics like how often did a user listen to a certain artist etc during the last 30 days, those records are deleted after 30 days.
